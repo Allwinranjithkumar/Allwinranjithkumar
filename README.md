@@ -1,14 +1,34 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Developing autonomous driving algorithms (Bosch Future Mobility Challenge) and full-stack medical support systems (PharmaSynk).<br><br>👯 I’m looking to collaborate on<br>Open-source robotics, computer vision pipelines, or AI-powered embedded systems.<br><br>🤝 I’m looking for help with<br>Advanced deployment of ML models on edge devices (like Raspberry Pi/STM32) and optimizing real-time inference.<br><br>🌱 I’m currently learning<br>Advanced real-time object detection (YOLO), ROS integration, and building scalable full-stack web applications.
+﻿# Hey, I'm Allwin 👋
 
+I'm an engineering student who's really into robotics, computer vision, and building things that actually do something in the real world — not just on paper.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/allwinranjithkumar) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![SQL](https://img.shields.io/badge/sql-%234479A1.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-
+Right now I'm deep in two projects: one is Bosch's Future Mobility Challenge where I'm working on autonomous driving algorithms, and the other is PharmaSynk, a full-stack medical support system I've been building from scratch. Both have been brutal and fun in equal measure.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Allwinranjithkumar&icon=0&color=0)](https://visitcount.itsvg.in)
+
+## What I'm up to
+
+**Building** — Autonomous driving logic for the Bosch challenge, and the PharmaSynk platform on the side. Context switching between robotics and web dev is chaotic but I've gotten used to it.
+
+**Trying to figure out** — How to properly deploy ML models on edge hardware. Getting YOLO running smoothly on a Raspberry Pi or STM32 without it choking is genuinely hard and I'm still figuring it out. If you've done this, I'd love to talk.
+
+**Currently learning** — ROS (still wrapping my head around it), better YOLO pipelines, and picking up more on the full-stack side — mostly just building things and breaking them.
+
+**Open to collaborating on** — Computer vision projects, robotics stuff, or anything involving embedded AI. If you're working on something interesting in that space, reach out.
+
+---
+
+## Tech I actually use
+
+```
+Python · C++ · JavaScript · SQL · React · FastAPI
+OpenCV · TensorFlow · PyTorch · Arduino · PostgreSQL · Docker
+```
+
+---
+
+## Find me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allwinranjithkumar)
+
+📬 allwinranjithkumar@gmail.com
