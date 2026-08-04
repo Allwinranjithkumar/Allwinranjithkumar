@@ -21,8 +21,8 @@ Clinical support system built for PSG IMSR. Handles prescriptions, care plans, a
 
 ## Highlights
 
-- 🏁 **Bosch Future Mobility Challenge 2024–25** — Semi-Finalist, top 128 globally. Built autonomous perception and lane detection pipelines with OpenCV + ROS2.
-- 🚗 **Autonomous BAJA — AIR 13, SAE India** — Built a Lane Keep Assist system for an autonomous BAJA vehicle. Ranked 13th nationally.
+- **Bosch Future Mobility Challenge 2024-25** — Semi-Finalist, top 128 globally. Built autonomous perception and lane detection pipelines with OpenCV + ROS2.
+- **Autonomous BAJA — AIR 13, SAE India** — Built a Lane Keep Assist system for an autonomous BAJA vehicle. Ranked 13th nationally.
 
 ---
 
@@ -38,10 +38,10 @@ Clinical support system built for PSG IMSR. Handles prescriptions, care plans, a
 
 ## Currently
 
-- 📍 Coimbatore, India
-- 🎓 B.E. EEE @ PSG iTech — CGPA 8.46 (2023–2027)
-- 💼 Product Engineer Trainee @ Jawanexis Technologies
-- 📬 allwinranjithkumar@gmail.com | +91 95668 91655
+- Coimbatore, India
+- B.E. EEE @ PSG iTech — CGPA 8.46 (2023–2027)
+- Product Engineer Trainee @ Jawanexis Technologies
+- allwinranjithkumar@gmail.com | +91 95668 91655
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/allwin-ranjithkumar)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/)
