@@ -1,10 +1,10 @@
-<a href="https://portfolio-rho-ecru-tv16pnyfo0.vercel.app"><img src="assets/banner.png" alt="Allwin R, full-stack developer" width="100%"></a>
+<a href="https://allwinr.vercel.app"><img src="assets/banner.png" alt="Allwin R, full-stack developer" width="100%"></a>
 
 ### Electrical Engineer by education. Software Engineer by passion.
 
 I'm a final-year EEE student at PSG iTech, Coimbatore. I build full-stack apps, backends and software for vehicles.
 
-**[Portfolio](https://portfolio-rho-ecru-tv16pnyfo0.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/allwin-ranjithkumar-2a5871289/)**
+**[Portfolio](https://allwinr.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/allwin-ranjithkumar-2a5871289/)**
 
 ## Selected work
 
