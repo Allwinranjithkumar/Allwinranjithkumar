@@ -18,7 +18,7 @@ I'm a final-year EEE student at PSG iTech, Coimbatore. I build full-stack apps, 
 
 ## Experience
 
-- **Radiant Global Technology**, incoming Application Analyst, from Feb 2027
+- **Radiant Global Technology**, incoming intern from Feb 2027, then Application Analyst from July
 - **Jawanexis Technologies**, Product Engineer Trainee (internship)
 - **Team ASTERIX, SAE India aBAJA**, Technical Engineer
 
