@@ -1,71 +1,48 @@
-﻿# Allwin R
+<a href="https://portfolio-rho-ecru-tv16pnyfo0.vercel.app"><img src="assets/banner.png" alt="Allwin R, full-stack developer" width="100%"></a>
 
-EEE undergrad at PSG iTech, Coimbatore. I work mostly at the intersection of robotics, computer vision, and backend systems — whatever the problem needs.
+### Electrical Engineer by education. Software Engineer by passion.
 
-Currently interning at **Jawanexis Technologies** as a Product Engineer Trainee, building backend APIs and database modules for a Learning Management System (course management, auth, analytics) on a RestAPI + PostgreSQL stack.
+I'm a final-year EEE student at PSG iTech, Coimbatore. I build full-stack apps, backends and software for vehicles.
 
----
+**[Portfolio](https://portfolio-rho-ecru-tv16pnyfo0.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/allwin-ranjithkumar-2a5871289/)**
 
-## Things I've built
+## Selected work
 
-**[Team Fusionfleet](https://github.com/Allwinranjithkumar)** — *OpenCV, ROS2, Python* `Dec 2024`  
-Autonomous mobility software for the Bosch Future Mobility Challenge. Real-time lane detection and trajectory tracking. We were 1 of 2 Indian teams to make the international semi-finals out of 128 global teams. Spent a lot of time squeezing performance out of the CV pipeline to keep it stable under real driving conditions.
+| Project | What it is | Links |
+| --- | --- | --- |
+| **CodeItAnywhere** | Coding contest platform with anti-cheat checks and a sandboxed judge for five languages. **Used by 200+ students.** | [Live](https://codeitanywhere.vercel.app) |
+| **Team Fusionfleet** | Self-driving software for a scale car. **Semi-finalist, Bosch Future Mobility Challenge 2025**, one of two Indian teams out of 128. | [Code](https://github.com/Allwinranjithkumar/fusionfleet-BFMC2025) · [Video](https://www.youtube.com/watch?v=gmtWR5Jb5Xo) |
+| **AI-integrated LMS** | Learning platform with student and teacher workspaces and AI tools. Built during my internship. | [Code](https://github.com/Allwinranjithkumar/lms) · [Live](https://lms-one-bay-33.vercel.app) |
+| **m2c** | Compiler that turns a subset of MATLAB into portable C. **All 386 test cases match MATLAB** in a tone detector project. | [Code](https://github.com/Allwinranjithkumar/m2c) · [Live](https://m2c-two.vercel.app) |
+| **aBAJA Lane Keep Assist** | Lane tracking for an autonomous BAJA vehicle. The team ranked **13th in India**. | [Code](https://github.com/Allwinranjithkumar/lka_abaja) |
 
-**[CodeItAnywhere](https://github.com/Allwinranjithkumar)** — *Node.js, PostgreSQL, Docker, JavaScript* `Mar 2025`  
-An online judge I built for college — supports 5 languages, 200+ students use it. Sandboxed execution, real-time leaderboards, per-submission time/memory limits. Also added anti-cheat (tab-switch and copy-paste detection) because apparently people will try anything.
+## Experience
 
-**[PharmaSynk](https://github.com/Allwinranjithkumar)** — *FastAPI, PostgreSQL* `Aug 2025`  
-Clinical support system built for PSG IMSR. Handles prescriptions, care plans, and discharge summaries across 3 hospital workflows. The part I'm most proud of: a DDI checker that parses 8,000 DrugBank records and cuts drug interaction lookup from minutes to under 5 seconds. Also built 12 REST endpoints and ETL pipelines for lab analysis and pharmacotherapy plans.
+- **Radiant Global Technology**, incoming Application Analyst, from Feb 2027
+- **Jawanexis Technologies**, Product Engineer Trainee (internship)
+- **Team ASTERIX, SAE India aBAJA**, Technical Engineer
 
----
+## Toolkit
 
-## Highlights
+**App and web**<br>
+![React](https://img.shields.io/badge/React-1a1a1a?style=flat-square&logo=react&logoColor=db5c1d)
+![Next.js](https://img.shields.io/badge/Next.js-1a1a1a?style=flat-square&logo=nextdotjs&logoColor=db5c1d)
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1a1a?style=flat-square&logo=typescript&logoColor=db5c1d)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1a1a1a?style=flat-square&logo=tailwindcss&logoColor=db5c1d)
+![Capacitor](https://img.shields.io/badge/Capacitor-1a1a1a?style=flat-square&logo=capacitor&logoColor=db5c1d)
 
-- **Bosch Future Mobility Challenge 2024-25** — Semi-Finalist, top 128 globally. Built autonomous perception and lane detection pipelines with OpenCV + ROS2.
-- **Autonomous BAJA — AIR 13, SAE India** — Built a Lane Keep Assist system for an autonomous BAJA vehicle. Ranked 13th nationally.
+**Backend**<br>
+![Node.js](https://img.shields.io/badge/Node.js-1a1a1a?style=flat-square&logo=nodedotjs&logoColor=db5c1d)
+![Express](https://img.shields.io/badge/Express-1a1a1a?style=flat-square&logo=express&logoColor=db5c1d)
+![FastAPI](https://img.shields.io/badge/FastAPI-1a1a1a?style=flat-square&logo=fastapi&logoColor=db5c1d)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1a1a?style=flat-square&logo=postgresql&logoColor=db5c1d)
+![Prisma](https://img.shields.io/badge/Prisma-1a1a1a?style=flat-square&logo=prisma&logoColor=db5c1d)
+![Supabase](https://img.shields.io/badge/Supabase-1a1a1a?style=flat-square&logo=supabase&logoColor=db5c1d)
+![Docker](https://img.shields.io/badge/Docker-1a1a1a?style=flat-square&logo=docker&logoColor=db5c1d)
 
----
-
-## Tech Stack
-
-**Languages**
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Frameworks & Libraries**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Tools & Platforms**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878A?style=for-the-badge&logo=arduino&logoColor=white)
-
----
-
-## Currently
-
-- Coimbatore, India
-- B.E. EEE @ PSG iTech — CGPA 8.46 (2023–2027)
-- Product Engineer Trainee @ Jawanexis Technologies
-- allwinranjithkumar@gmail.com | +91 95668 91655
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/allwin-ranjithkumar)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Allwinranjithkumar)
+**Vision and embedded**<br>
+![Python](https://img.shields.io/badge/Python-1a1a1a?style=flat-square&logo=python&logoColor=db5c1d)
+![OpenCV](https://img.shields.io/badge/OpenCV-1a1a1a?style=flat-square&logo=opencv&logoColor=db5c1d)
+![C](https://img.shields.io/badge/C-1a1a1a?style=flat-square&logo=c&logoColor=db5c1d)
+![C++](https://img.shields.io/badge/C%2B%2B-1a1a1a?style=flat-square&logo=cplusplus&logoColor=db5c1d)
+![KiCad](https://img.shields.io/badge/KiCad-1a1a1a?style=flat-square&logo=kicad&logoColor=db5c1d)
