@@ -14,7 +14,6 @@ I'm a final-year EEE student at PSG iTech, Coimbatore. I build full-stack apps, 
 | **Team Fusionfleet** | Self-driving software for a scale car. **Semi-finalist, Bosch Future Mobility Challenge 2025**, one of two Indian teams out of 128. | [Code](https://github.com/Allwinranjithkumar/fusionfleet-BFMC2025) · [Video](https://www.youtube.com/watch?v=gmtWR5Jb5Xo) |
 | **AI-integrated LMS** | Learning platform with student and teacher workspaces and AI tools. Built during my internship. | [Code](https://github.com/Allwinranjithkumar/lms) · [Live](https://lms-one-bay-33.vercel.app) |
 | **m2c** | Compiler that turns a subset of MATLAB into portable C. **All 386 test cases match MATLAB** in a tone detector project. | [Code](https://github.com/Allwinranjithkumar/m2c) · [Live](https://m2c-two.vercel.app) |
-| **aBAJA Lane Keep Assist** | Lane tracking for an autonomous BAJA vehicle. The team ranked **13th in India**. | [Code](https://github.com/Allwinranjithkumar/lka_abaja) |
 
 ## Experience
 
