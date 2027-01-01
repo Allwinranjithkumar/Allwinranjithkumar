@@ -25,24 +25,24 @@ I'm a final-year EEE student at PSG iTech, Coimbatore. I build full-stack apps, 
 ## Toolkit
 
 **App and web**<br>
-![React](https://img.shields.io/badge/React-1a1a1a?style=flat-square&logo=react&logoColor=db5c1d)
-![Next.js](https://img.shields.io/badge/Next.js-1a1a1a?style=flat-square&logo=nextdotjs&logoColor=db5c1d)
-![TypeScript](https://img.shields.io/badge/TypeScript-1a1a1a?style=flat-square&logo=typescript&logoColor=db5c1d)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1a1a1a?style=flat-square&logo=tailwindcss&logoColor=db5c1d)
-![Capacitor](https://img.shields.io/badge/Capacitor-1a1a1a?style=flat-square&logo=capacitor&logoColor=db5c1d)
+<img src="assets/logos/react.svg" alt="React" height="38">
+<img src="assets/logos/nextdotjs.svg" alt="Next.js" height="38">
+<img src="assets/logos/typescript.svg" alt="TypeScript" height="38">
+<img src="assets/logos/tailwindcss.svg" alt="Tailwind CSS" height="38">
+<img src="assets/logos/capacitor.svg" alt="Capacitor" height="38">
 
 **Backend**<br>
-![Node.js](https://img.shields.io/badge/Node.js-1a1a1a?style=flat-square&logo=nodedotjs&logoColor=db5c1d)
-![Express](https://img.shields.io/badge/Express-1a1a1a?style=flat-square&logo=express&logoColor=db5c1d)
-![FastAPI](https://img.shields.io/badge/FastAPI-1a1a1a?style=flat-square&logo=fastapi&logoColor=db5c1d)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1a1a?style=flat-square&logo=postgresql&logoColor=db5c1d)
-![Prisma](https://img.shields.io/badge/Prisma-1a1a1a?style=flat-square&logo=prisma&logoColor=db5c1d)
-![Supabase](https://img.shields.io/badge/Supabase-1a1a1a?style=flat-square&logo=supabase&logoColor=db5c1d)
-![Docker](https://img.shields.io/badge/Docker-1a1a1a?style=flat-square&logo=docker&logoColor=db5c1d)
+<img src="assets/logos/nodejs.svg" alt="Node.js" height="38">
+<img src="assets/logos/express.svg" alt="Express" height="38">
+<img src="assets/logos/fastapi.svg" alt="FastAPI" height="38">
+<img src="assets/logos/postgresql.svg" alt="PostgreSQL" height="38">
+<img src="assets/logos/prisma.svg" alt="Prisma" height="38">
+<img src="assets/logos/supabase.svg" alt="Supabase" height="38">
+<img src="assets/logos/docker.svg" alt="Docker" height="38">
 
 **Vision and embedded**<br>
-![Python](https://img.shields.io/badge/Python-1a1a1a?style=flat-square&logo=python&logoColor=db5c1d)
-![OpenCV](https://img.shields.io/badge/OpenCV-1a1a1a?style=flat-square&logo=opencv&logoColor=db5c1d)
-![C](https://img.shields.io/badge/C-1a1a1a?style=flat-square&logo=c&logoColor=db5c1d)
-![C++](https://img.shields.io/badge/C%2B%2B-1a1a1a?style=flat-square&logo=cplusplus&logoColor=db5c1d)
-![KiCad](https://img.shields.io/badge/KiCad-1a1a1a?style=flat-square&logo=kicad&logoColor=db5c1d)
+<img src="assets/logos/python.svg" alt="Python" height="38">
+<img src="assets/logos/opencv.svg" alt="OpenCV" height="38">
+<img src="assets/logos/c.svg" alt="C" height="38">
+<img src="assets/logos/cplusplus.svg" alt="C++" height="38">
+<img src="assets/logos/kicad.svg" alt="KiCad" height="38">
